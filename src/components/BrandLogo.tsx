@@ -1,9 +1,6 @@
 interface BrandLogoProps {
   light?: boolean;
   className?: string;
-
-  depth?: "sm" | "md";
-
   height?: number;
 }
 

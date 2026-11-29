@@ -22,7 +22,7 @@ export const NAV_LINKS = [
 ] as const;
 
 const photo = (id: string): string =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1200&q=80`;
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1000&q=70`;
 
 export const STUDIO_PHOTOS = {
   aboutHero: {

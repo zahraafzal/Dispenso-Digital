@@ -258,18 +258,16 @@ body::before {
 
 /* Embossed header logo */
 .logo-emboss {
-  filter:
-    drop-shadow(-1px -1px 0 rgba(255, 255, 255, 0.95))
-    drop-shadow(1px 1px 0 #0a3a7a)
-    drop-shadow(1.5px 2px 0 #093266)
-    drop-shadow(3px 5px 5px rgba(12, 45, 94, 0.35));
+  filter: drop-shadow(0 2px 3px rgba(12, 45, 94, 0.25));
 }
 .wordmark-emboss {
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-  text-shadow:
-    -1px -1px 0 rgba(255, 255, 255, 0.95),
-    1px 1px 0 #0a3a7a,
-    2px 2px 0 #093266,
-    3px 5px 6px rgba(12, 45, 94, 0.35);
 }
 
+
+@media (max-width: 767px) {
+  * {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}

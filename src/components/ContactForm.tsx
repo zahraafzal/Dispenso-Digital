@@ -41,7 +41,7 @@ export function buildInquiryText(values: InquiryValues): string {
   ].join('\n');
 }
 
-function isSuccessPayload(data: any): boolean {
+function isSuccessPayload(data: { success?: unknown } | null): boolean {
   return data?.success === true || data?.success === 'true';
 }
 
@@ -150,7 +150,7 @@ export default function ContactForm({ initialService = GENERAL_SERVICE }: Contac
         }),
         signal: controller.signal,
       });
-      const data: unknown = await response.json().catch(() => null);
+      const data: { success?: unknown } | null = await response.json().catch(() => null);
       if (!response.ok || !isSuccessPayload(data)) {
         throw new Error('Submission failed');
       }

@@ -33,7 +33,7 @@ export default function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         solid
-          ? 'border-b border-white/70 bg-white/75 shadow-[0_10px_30px_-14px_rgba(12,45,94,0.25)] backdrop-blur-xl'
+          ? 'border-b border-white/70 bg-white/95 md:bg-white/75 shadow-[0_10px_30px_-14px_rgba(12,45,94,0.25)] backdrop-blur-xl'
           : 'border-b border-transparent bg-transparent'
       }`}
     >
