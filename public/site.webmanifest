@@ -1,0 +1,14 @@
+{
+  "name": "Dispenso Digital",
+  "short_name": "Dispenso",
+  "description": "Digital agency for web and mobile development, UI/UX design, branding and digital marketing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0F4C9C",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/favicon.png", "sizes": "any", "type": "image/png" }
+  ]
+}
